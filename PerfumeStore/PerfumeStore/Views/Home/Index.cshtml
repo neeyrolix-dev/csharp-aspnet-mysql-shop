@@ -1,0 +1,27 @@
+﻿@{
+    ViewData["Title"] = "Головна";
+}
+
+<div class="position-relative d-flex align-items-center justify-content-center text-center" style="height: 85vh; background: #000; overflow: hidden;">
+    <div class="position-absolute w-100 h-100" style="background: url('https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?auto=format&fit=crop&w=1920&q=80') center/cover; filter: brightness(0.4) grayscale(0.5);"></div>
+    
+    <div class="position-relative text-white z-1" style="padding: 0 20px;">
+        <h6 class="text-gold mb-4" style="letter-spacing: 5px; font-weight: 600;">PROFESSIONAL SELECTION</h6>
+        <h1 class="display-2 mb-4 text-uppercase" style="letter-spacing: 10px; font-family: 'Playfair Display', serif;">NOIR PARFUMS</h1>
+        <p class="lead mb-5 fw-light" style="max-width: 600px; margin: 0 auto;">Мистецтво селективної парфумерії. Знайдіть аромат, який стане вашим невидимим підписом.</p>
+        <a asp-controller="Products" asp-action="Index" class="btn btn-premium px-5 py-3 bg-transparent text-white" style="border-color: #fff;">ВІДКРИТИ КОЛЕКЦІЮ</a>
+    </div>
+</div>
+
+<div class="container py-5 my-5">
+    <div class="row g-0 align-items-center bg-white shadow-sm">
+        <div class="col-md-6 p-5 text-center text-md-start">
+            <h2 class="mb-4 text-uppercase" style="letter-spacing: 3px;">Абсолютна якість</h2>
+            <p class="text-muted mb-4" style="line-height: 1.8;">Ми співпрацюємо виключно з офіційними дистриб'юторами та перевіреними парфумерними домами. Кожен флакон у нашому каталозі — це гарантія автентичності та найвищого стандарту індустрії.</p>
+            <a asp-controller="Products" asp-action="Index" class="btn btn-premium bg-black text-white">ПЕРЕГЛЯНУТИ КАТАЛОГ</a>
+        </div>
+        <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=800&q=80" class="img-fluid w-100" style="object-fit: cover; height: 500px;" alt="Quality">
+        </div>
+    </div>
+</div>

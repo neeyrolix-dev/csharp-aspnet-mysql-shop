@@ -1,0 +1,23 @@
+﻿@inject SignInManager<IdentityUser> SignInManager
+@{
+    var hasExternalLogins = (await SignInManager.GetExternalAuthenticationSchemesAsync()).Any();
+}
+<ul class="nav flex-column gap-2">
+    <li class="nav-item">
+        <a class="nav-link text-uppercase small fw-bold @(ManageNavPages.IndexNavClass(ViewContext) == "active" ? "text-gold bg-dark" : "text-dark")" id="profile" asp-page="./Index">Профіль</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link text-uppercase small fw-bold @(ManageNavPages.EmailNavClass(ViewContext) == "active" ? "text-gold bg-dark" : "text-dark")" id="email" asp-page="./Email">Email</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link text-uppercase small fw-bold @(ManageNavPages.ChangePasswordNavClass(ViewContext) == "active" ? "text-gold bg-dark" : "text-dark")" id="change-password" asp-page="./ChangePassword">Пароль</a>
+    </li>
+    <li class="nav-item mt-4 pt-3 border-top">
+        <a class="nav-link text-uppercase small fw-bold text-dark" asp-controller="Home" asp-action="Index">Повернутися в магазин</a>
+    </li>
+</ul>
+
+<style>
+    .nav-link.text-dark:hover { background-color: #f8f9fa; }
+    .bg-dark { background-color: #000 !important; color: var(--color-gold) !important; }
+</style>

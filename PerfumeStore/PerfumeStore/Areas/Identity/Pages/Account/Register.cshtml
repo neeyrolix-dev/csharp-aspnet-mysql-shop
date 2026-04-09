@@ -1,0 +1,49 @@
+﻿@page
+@model RegisterModel
+@{
+    ViewData["Title"] = "Реєстрація";
+}
+
+<div class="container py-5 mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 col-lg-5 bg-white p-5 shadow-sm border">
+            <div class="text-center mb-5">
+                <h2 class="text-uppercase fw-bold mb-3" style="letter-spacing: 3px;">НОВИЙ КЛІЄНТ</h2>
+                <p class="text-muted small">Створіть профіль для доступу до історії замовлень.</p>
+            </div>
+
+            <form id="registerForm" asp-route-returnUrl="@Model.ReturnUrl" method="post">
+                <div asp-validation-summary="ModelOnly" class="text-danger small mb-3"></div>
+
+                <div class="mb-4 form-floating">
+                    <input asp-for="Input.Email" class="form-control border-0 border-bottom rounded-0 px-0 shadow-none" autocomplete="username" aria-required="true" placeholder="name@example.com" />
+                    <label asp-for="Input.Email" class="px-0 text-muted small text-uppercase">Email адреса</label>
+                    <span asp-validation-for="Input.Email" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-4 form-floating">
+                    <input asp-for="Input.Password" class="form-control border-0 border-bottom rounded-0 px-0 shadow-none" autocomplete="new-password" aria-required="true" placeholder="password" />
+                    <label asp-for="Input.Password" class="px-0 text-muted small text-uppercase">Пароль</label>
+                    <span asp-validation-for="Input.Password" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-5 form-floating">
+                    <input asp-for="Input.ConfirmPassword" class="form-control border-0 border-bottom rounded-0 px-0 shadow-none" autocomplete="new-password" aria-required="true" placeholder="password" />
+                    <label asp-for="Input.ConfirmPassword" class="px-0 text-muted small text-uppercase">Підтвердіть пароль</label>
+                    <span asp-validation-for="Input.ConfirmPassword" class="text-danger small"></span>
+                </div>
+
+                <button id="registerSubmit" type="submit" class="btn btn-premium bg-black text-white w-100 py-3 mb-4 fw-bold">ЗАРЕЄСТРУВАТИСЯ</button>
+
+                <div class="text-center">
+                    <span class="text-muted small">Вже є акаунт?</span>
+                    <a asp-page="./Login" class="text-dark small text-decoration-none fw-bold ms-2 border-bottom border-dark pb-1">УВІЙТИ</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,710 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\views\\cart\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\views\\cart\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\migrations\\20260304135644_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\migrations\\20260304135644_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\areas\\identity\\pages\\account\\manage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\areas\\identity\\pages\\account\\manage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\areas\\identity\\pages\\account\\confirmemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\areas\\identity\\pages\\account\\confirmemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\areas\\identity\\pages\\account\\manage\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\areas\\identity\\pages\\account\\manage\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\migrations\\20260309080052_enterprisearchitecture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\migrations\\20260309080052_enterprisearchitecture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\migrations\\20260304145323_fullsystemupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\migrations\\20260304145323_fullsystemupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\migrations\\20260304144925_identityandorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\migrations\\20260304144925_identityandorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\migrations\\20260304144357_addimageurltoproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\migrations\\20260304144357_addimageurltoproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\areas\\identity\\pages\\account\\manage\\managenavpages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\areas\\identity\\pages\\account\\manage\\managenavpages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|g:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\perfumestore\\perfumestore\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E0D2022B-1606-4D17-B8AF-D7221DB7DC3E}|PerfumeStore\\PerfumeStore.csproj|solutionrelative:perfumestore\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 33,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Program.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Program.cs",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Program.cs",
+              "RelativeToolTip": "PerfumeStore\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwCgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T13:55:12.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Views\\_ViewStart.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T09:04:41.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Views\\_ViewImports.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T09:04:39.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\appsettings.json",
+              "RelativeDocumentMoniker": "PerfumeStore\\appsettings.json",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\appsettings.json",
+              "RelativeToolTip": "PerfumeStore\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-04T12:55:14.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T09:04:30.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAkwIMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T14:27:17.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Views\\Products\\Index.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAkwDsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T14:32:37.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwDYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T14:38:51.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Views\\Products\\Details.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Views\\Products\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T14:38:31.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Views\\Products\\Delete.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T14:39:28.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Views\\Products\\Create.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T14:26:22.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Views\\Home\\Index.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T14:31:11.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Cart\\Success.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Views\\Cart\\Success.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Cart\\Success.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Views\\Cart\\Success.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T08:07:22.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAqwEQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T15:01:52.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Product.cs",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Models\\Product.cs",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Models\\Product.cs",
+              "RelativeToolTip": "PerfumeStore\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T13:52:20.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Models\\OrderItem.cs",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Models\\OrderItem.cs",
+              "RelativeToolTip": "PerfumeStore\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T14:49:06.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Order.cs",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Models\\Order.cs",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Models\\Order.cs",
+              "RelativeToolTip": "PerfumeStore\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T14:48:48.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Models\\ErrorViewModel.cs",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "PerfumeStore\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T09:03:27.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20260304135644_InitialCreate.cs",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Migrations\\20260304135644_InitialCreate.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Migrations\\20260304135644_InitialCreate.cs",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Migrations\\20260304135644_InitialCreate.cs",
+              "RelativeToolTip": "PerfumeStore\\Migrations\\20260304135644_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T13:56:45.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "PerfumeStore\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T13:54:21.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Controllers\\ProductsController.cs",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "PerfumeStore\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAgwHgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T14:23:21.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Controllers\\HomeController.cs",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PerfumeStore\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T13:58:24.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Controllers\\CartController.cs",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Controllers\\CartController.cs",
+              "RelativeToolTip": "PerfumeStore\\Controllers\\CartController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAwF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T15:01:16.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T08:17:30.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T11:35:31.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAkwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T08:17:21.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T08:18:11.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ConfirmEmail.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T11:35:24.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T09:03:54.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T08:17:47.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20260309080052_EnterpriseArchitecture.cs",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Migrations\\20260309080052_EnterpriseArchitecture.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Migrations\\20260309080052_EnterpriseArchitecture.cs",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Migrations\\20260309080052_EnterpriseArchitecture.cs",
+              "RelativeToolTip": "PerfumeStore\\Migrations\\20260309080052_EnterpriseArchitecture.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAuwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T08:00:52.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20260304145323_FullSystemUpdate.cs",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Migrations\\20260304145323_FullSystemUpdate.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Migrations\\20260304145323_FullSystemUpdate.cs",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Migrations\\20260304145323_FullSystemUpdate.cs",
+              "RelativeToolTip": "PerfumeStore\\Migrations\\20260304145323_FullSystemUpdate.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAwIAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T14:53:23.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20260304144925_IdentityAndOrders.cs",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Migrations\\20260304144925_IdentityAndOrders.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Migrations\\20260304144925_IdentityAndOrders.cs",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Migrations\\20260304144925_IdentityAndOrders.cs",
+              "RelativeToolTip": "PerfumeStore\\Migrations\\20260304144925_IdentityAndOrders.cs",
+              "ViewState": "AgIAAEMBAAAAAAAAAAAAwGABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T14:49:25.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20260304144357_AddImageUrlToProduct.cs",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Migrations\\20260304144357_AddImageUrlToProduct.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Migrations\\20260304144357_AddImageUrlToProduct.cs",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Migrations\\20260304144357_AddImageUrlToProduct.cs",
+              "RelativeToolTip": "PerfumeStore\\Migrations\\20260304144357_AddImageUrlToProduct.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T14:43:57.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "PerfumeStore\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T10:57:55.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T09:04:35.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T09:04:33.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ManageNavPages.cs",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "RelativeDocumentMoniker": "PerfumeStore\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "RelativeToolTip": "PerfumeStore\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T09:05:34.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "_ManageNav.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T08:18:02.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "site.css",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "PerfumeStore\\wwwroot\\css\\site.css",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "PerfumeStore\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAEIAAAAAAAAAAIBJwFgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-04T14:32:59.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "PerfumeStore\\ScaffoldingReadMe.txt",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "PerfumeStore\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-03-09T08:13:52.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "site.js",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "PerfumeStore\\wwwroot\\js\\site.js",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "PerfumeStore\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-04T15:02:02.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "PerfumeStore\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "G:\\2024-2025 (2 \u043A\u0443\u0440\u0441)\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430 (\u0431\u0434) _2\\PerfumeStore\\PerfumeStore\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "PerfumeStore\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-09T08:14:33.702Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

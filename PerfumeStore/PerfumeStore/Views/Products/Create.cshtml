@@ -1,0 +1,63 @@
+﻿@model PerfumeStore.Models.Product
+
+@{
+    ViewData["Title"] = "Додати товар";
+}
+
+<div class="container py-5 mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6 bg-white p-5 shadow-sm border">
+            <div class="text-center mb-4">
+                <p class="text-danger small fw-bold tracking-widest mb-1">ADMINISTRATOR PANEL</p>
+                <h3 class="text-uppercase fw-bold">НОВИЙ ТОВАР</h3>
+            </div>
+            
+            <form asp-action="Create" enctype="multipart/form-data">
+                <div asp-validation-summary="ModelOnly" class="text-danger small mb-3"></div>
+
+                <div class="mb-4">
+                    <label class="form-label small fw-bold text-muted">ФОТОГРАФІЯ (.JPG, .PNG)</label>
+                    <input type="file" name="imageFile" class="form-control" accept="image/*" />
+                </div>
+
+                <div class="mb-4">
+                    <label asp-for="Name" class="form-label small fw-bold text-muted">НАЗВА</label>
+                    <input asp-for="Name" class="form-control" placeholder="Baccarat Rouge 540" />
+                    <span asp-validation-for="Name" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-4">
+                    <label asp-for="Brand" class="form-label small fw-bold text-muted">БРЕНД</label>
+                    <input asp-for="Brand" class="form-control" placeholder="Maison Francis Kurkdjian" />
+                    <span asp-validation-for="Brand" class="text-danger small"></span>
+                </div>
+
+                <div class="row mb-4">
+                    <div class="col-6">
+                        <label asp-for="Price" class="form-label small fw-bold text-muted">ЦІНА (₴)</label>
+                        <input asp-for="Price" class="form-control" />
+                        <span asp-validation-for="Price" class="text-danger small"></span>
+                    </div>
+                    <div class="col-6">
+                        <label asp-for="VolumeMl" class="form-label small fw-bold text-muted">ОБ'ЄМ (МЛ)</label>
+                        <input asp-for="VolumeMl" class="form-control" />
+                        <span asp-validation-for="VolumeMl" class="text-danger small"></span>
+                    </div>
+                </div>
+
+                <div class="mb-5">
+                    <label asp-for="Description" class="form-label small fw-bold text-muted">ОПИС</label>
+                    <textarea asp-for="Description" class="form-control" rows="4"></textarea>
+                    <span asp-validation-for="Description" class="text-danger small"></span>
+                </div>
+
+                <button type="submit" class="btn btn-premium bg-black text-white w-100 py-3 mb-2">ЗБЕРЕГТИ В БАЗУ</button>
+                <a asp-action="Index" class="btn btn-light rounded-0 w-100 border text-uppercase small">Скасувати</a>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

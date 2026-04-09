@@ -1,0 +1,55 @@
+﻿@model PerfumeStore.Models.Product
+
+@{
+    ViewData["Title"] = "Редагувати";
+}
+
+<div class="container py-5 mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6 bg-white p-5 shadow-sm border">
+            <div class="text-center mb-4">
+                <p class="text-danger small fw-bold tracking-widest mb-1">ADMINISTRATOR PANEL</p>
+                <h3 class="text-uppercase fw-bold">РЕДАГУВАТИ: @Model.Name</h3>
+            </div>
+            
+            <form asp-action="Edit" enctype="multipart/form-data">
+                <input type="hidden" asp-for="Id" />
+                <input type="hidden" asp-for="ImageUrl" /> 
+
+                <div class="mb-4">
+                    <label class="form-label small fw-bold text-muted">НОВЕ ФОТО (ЗАЛИШТЕ ПУСТИМ, ЩОБ НЕ ЗМІНЮВАТИ)</label>
+                    <input type="file" name="imageFile" class="form-control" accept="image/*" />
+                </div>
+
+                <div class="mb-4">
+                    <label asp-for="Name" class="form-label small fw-bold text-muted">НАЗВА</label>
+                    <input asp-for="Name" class="form-control" />
+                </div>
+
+                <div class="mb-4">
+                    <label asp-for="Brand" class="form-label small fw-bold text-muted">БРЕНД</label>
+                    <input asp-for="Brand" class="form-control" />
+                </div>
+
+                <div class="row mb-4">
+                    <div class="col-6">
+                        <label asp-for="Price" class="form-label small fw-bold text-muted">ЦІНА (₴)</label>
+                        <input asp-for="Price" class="form-control" />
+                    </div>
+                    <div class="col-6">
+                        <label asp-for="VolumeMl" class="form-label small fw-bold text-muted">ОБ'ЄМ (МЛ)</label>
+                        <input asp-for="VolumeMl" class="form-control" />
+                    </div>
+                </div>
+
+                <div class="mb-5">
+                    <label asp-for="Description" class="form-label small fw-bold text-muted">ОПИС</label>
+                    <textarea asp-for="Description" class="form-control" rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-premium bg-black text-white w-100 py-3 mb-2">ОНОВИТИ ДАНІ</button>
+                <a asp-action="Index" class="btn btn-light rounded-0 w-100 border text-uppercase small">Скасувати</a>
+            </form>
+        </div>
+    </div>
+</div>

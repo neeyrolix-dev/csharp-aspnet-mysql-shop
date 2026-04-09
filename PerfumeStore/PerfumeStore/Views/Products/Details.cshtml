@@ -1,0 +1,29 @@
+﻿@model PerfumeStore.Models.Product
+
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<div class="container py-5 mt-5">
+    <div class="row g-5 align-items-center bg-white p-4 shadow-sm">
+        <div class="col-md-6 text-center bg-light p-4">
+            <img src="@(Model.ImageUrl ?? "https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=800&q=80")" class="img-fluid" style="max-height: 600px; object-fit: contain;" alt="@Model.Name">
+        </div>
+        <div class="col-md-6 ps-md-5">
+            <p class="text-uppercase text-muted mb-2" style="letter-spacing: 3px;">@Model.Brand</p>
+            <h1 class="display-4 fw-bold mb-4">@Model.Name</h1>
+            
+            <div class="d-flex align-items-center gap-4 mb-4 pb-4 border-bottom">
+                <h2 class="text-gold m-0">@Model.Price.ToString("N0") ₴</h2>
+                <span class="badge border border-dark text-dark rounded-0 px-3 py-2">@Model.VolumeMl мл</span>
+            </div>
+
+            <p class="text-muted mb-5" style="line-height: 1.8;">@Model.Description</p>
+
+            <form asp-controller="Cart" asp-action="AddToCart" asp-route-id="@Model.Id" method="post">
+                <button type="submit" class="btn btn-premium bg-black text-white w-100 py-3 mb-3 fs-6">ДОДАТИ У КОШИК</button>
+            </form>
+            <a asp-action="Index" class="btn btn-outline-dark rounded-0 w-100 py-2">ПОВЕРНУТИСЯ ДО КАТАЛОГУ</a>
+        </div>
+    </div>
+</div>

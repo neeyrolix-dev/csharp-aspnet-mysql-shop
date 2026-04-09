@@ -1,0 +1,69 @@
+﻿@model List<PerfumeStore.Controllers.CartItem>
+
+@{
+    ViewData["Title"] = "Кошик";
+}
+
+<div class="container py-5 mt-4">
+    <h2 class="text-uppercase fw-bold mb-5" style="letter-spacing: 3px;">Ваш Кошик</h2>
+
+    @if (!Model.Any())
+    {
+        <div class="bg-white p-5 text-center shadow-sm border">
+            <i class="fa-solid fa-bag-shopping text-muted mb-4" style="font-size: 4rem;"></i>
+            <h4 class="mb-4">Ваш кошик наразі порожній</h4>
+            <a asp-controller="Products" asp-action="Index" class="btn btn-premium bg-black text-white px-5">ПЕРЕЙТИ ДО ПОКУПОК</a>
+        </div>
+    }
+    else
+    {
+        <div class="row g-5">
+            <div class="col-lg-8">
+                <div class="bg-white p-4 shadow-sm border">
+                    @foreach (var item in Model)
+                    {
+                        <div class="row align-items-center mb-4 pb-4 border-bottom">
+                            <div class="col-3 col-md-2">
+                                <img src="@(item.ImageUrl ?? "https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=150&q=80")" class="img-fluid bg-light" alt="@item.Name">
+                            </div>
+                            <div class="col-9 col-md-6">
+                                <p class="text-muted small text-uppercase mb-1">@item.Brand</p>
+                                <h6 class="fw-bold mb-1">@item.Name</h6>
+                                <p class="text-muted small m-0">К-ть: @item.Quantity</p>
+                            </div>
+                            <div class="col-12 col-md-4 text-md-end mt-3 mt-md-0">
+                                <p class="fw-bold mb-2">@item.Total.ToString("N0") ₴</p>
+                                <a asp-action="Remove" asp-route-id="@item.ProductId" class="text-danger small text-decoration-none text-uppercase"><i class="fa-solid fa-xmark me-1"></i>Видалити</a>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+            
+            <div class="col-lg-4">
+                <div class="bg-black text-white p-5">
+                    <h5 class="text-uppercase mb-4 pb-3 border-bottom border-secondary">Підсумок</h5>
+                    <div class="d-flex justify-content-between mb-4">
+                        <span class="text-secondary">Доставка</span>
+                        <span>За тарифами НП</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-5">
+                        <span class="fw-bold fs-5">ДО СПЛАТИ</span>
+                        <span class="text-gold fw-bold fs-5">@Model.Sum(x => x.Total).ToString("N0") ₴</span>
+                    </div>
+
+                    @if (User.Identity.IsAuthenticated)
+                    {
+                        <form asp-action="Checkout" method="post">
+                            <button type="submit" class="btn btn-premium bg-white text-black w-100 py-3 fw-bold">ОФОРМИТИ ЗАМОВЛЕННЯ</button>
+                        </form>
+                    }
+                    else
+                    {
+                        <a asp-area="Identity" asp-page="/Account/Login" class="btn btn-premium bg-transparent text-white w-100 py-3 border-white">УВІЙДІТЬ ДЛЯ ОФОРМЛЕННЯ</a>
+                    }
+                </div>
+            </div>
+        </div>
+    }
+</div>
